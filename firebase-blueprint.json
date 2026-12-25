@@ -1,0 +1,135 @@
+{
+  "entities": {
+    "DiscoveredSet": {
+      "title": "DiscoveredSet",
+      "description": "A community-published MHFU mixed armor set shared in the Discovered Sets catalog.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Unique document ID for the discovered set."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Display title of the armor set."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["slot-efficient", "popular"],
+          "description": "Catalog grouping for the set."
+        },
+        "archetype": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Short archetype or bridge description."
+        },
+        "hunterClass": {
+          "type": "string",
+          "enum": ["blademaster", "gunner"],
+          "description": "Weapon class compatibility."
+        },
+        "weaponFocus": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120,
+          "description": "Recommended weapon type or focus note."
+        },
+        "weaponSlots": {
+          "type": "number",
+          "description": "Required weapon decoration slots (0 to 3)."
+        },
+        "pieceIds": {
+          "type": "object",
+          "description": "Map of armor slot (head, chest, arms, waist, legs) to armor piece ID."
+        },
+        "targets": {
+          "type": "array",
+          "description": "Target skill thresholds for the set (max 12 items)."
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 600,
+          "description": "Notes explaining how the set is gemmed or used."
+        },
+        "tags": {
+          "type": "array",
+          "description": "Short filter tags (max 12 items)."
+        },
+        "isCommunityCustom": {
+          "type": "boolean",
+          "description": "Always true for user-published entries."
+        },
+        "openSkillTags": {
+          "type": "array",
+          "description": "Optional Open Prio / Open Support tags on skills (max 24 items)."
+        },
+        "placements": {
+          "type": "array",
+          "description": "Optional manual decoration placements (max 24 items)."
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the user who published this set."
+        },
+        "authorLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "description": "Non-PII display label for the publisher (e.g., first name or 'Hunter')."
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["public"],
+          "description": "Visibility scope enabling safe list queries."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the set was published."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last modification."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category",
+        "archetype",
+        "hunterClass",
+        "weaponFocus",
+        "weaponSlots",
+        "pieceIds",
+        "targets",
+        "notes",
+        "tags",
+        "isCommunityCustom",
+        "openSkillTags",
+        "placements",
+        "ownerId",
+        "authorLabel",
+        "visibility",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/discoveredSets/{setId}": {
+      "schema": { "$ref": "#/entities/DiscoveredSet" },
+      "description": "Publicly readable community-published MHFU discovered sets; verified owners can create, update metadata/tags, and delete their own entries."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MHFU Armory Forge",
+  "description": "Monster Hunter Freedom Unite armor set maker, compound skill solver, and slot-packing decoration optimizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

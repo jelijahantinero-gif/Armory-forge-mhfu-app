@@ -1,0 +1,5422 @@
+[
+    {
+        "name": "Attack Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Attack",
+                "points": 1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Power Seed",
+                "amount": 1
+            },
+            {
+                "name": "Kut-Ku Scale",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Fierce Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Attack",
+                "points": 3
+            },
+            {
+                "name": "Defense",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Fire Wyvern Claw",
+                "amount": 1
+            },
+            {
+                "name": "Demondrug",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Strongest Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Attack",
+                "points": 5
+            },
+            {
+                "name": "Defense",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "HrdFireWyvernClw",
+                "amount": 4
+            },
+            {
+                "name": "Mega Demondrug",
+                "amount": 3
+            },
+            {
+                "name": "Lthr Pelagus Plt",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Defense Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Defense",
+                "points": 1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Sm Hermitaur Shl",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Turtle Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Defense",
+                "points": 3
+            },
+            {
+                "name": "All Resist",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Blk Gravios Shl",
+                "amount": 1
+            },
+            {
+                "name": "Hermitaur Claw",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Turtle Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Defense",
+                "points": 3
+            },
+            {
+                "name": "All Resist",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "HrdHermitaurClaw",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Steadfast Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Faint",
+                "points": 1
+            },
+            {
+                "name": "Paralysis",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Velociprey Fang",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Anti-Faint Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Faint",
+                "points": 3
+            },
+            {
+                "name": "Paralysis",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Velocidrome Claw",
+                "amount": 2
+            },
+            {
+                "name": "Pur Rubbery Hide",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Steadfast Jewel+",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Faint",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "LthrC.BlangoTail",
+                "amount": 1
+            },
+            {
+                "name": "ThkBullfangoPelt",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Paralysis Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Paralysis",
+                "points": 1
+            },
+            {
+                "name": "Poison",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Genprey Fang",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "AntiParalyzJewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Paralysis",
+                "points": 3
+            },
+            {
+                "name": "Poison",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Paralysis Sac",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Paralysis Jewel+",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Paralysis",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "VespoidQn'sCrown",
+                "amount": 1
+            },
+            {
+                "name": "Thunderbug Jelly",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Pep Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Sleep",
+                "points": 1
+            },
+            {
+                "name": "Water Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Sleep Herb",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Jolt Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Sleep",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Sleep Sac",
+                "amount": 1
+            },
+            {
+                "name": "Sleepyfish",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Antidote Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Poison",
+                "points": 1
+            },
+            {
+                "name": "Faint",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Ioprey Fang",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Antivenin Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Poison",
+                "points": 3
+            },
+            {
+                "name": "Faint",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Poison Sac",
+                "amount": 2
+            },
+            {
+                "name": "Herbal Medicine",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Antidote Jewel+",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Poison",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "DeadlyPoisonSac",
+                "amount": 1
+            },
+            {
+                "name": "SpecRemobraSkin+",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Retroviral Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Antiseptic",
+                "points": 1
+            },
+            {
+                "name": "Sneak",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Conga Pelt",
+                "amount": 2
+            },
+            {
+                "name": "Bitterbug",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Antiviral Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Antiseptic",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Congalala Pelt",
+                "amount": 2
+            },
+            {
+                "name": "Antiseptic Stone",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Antiviral Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Antiseptic",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "HrdCongalalaPlt+",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Tireless Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Fatigue",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Fire Drgn Webbng",
+                "amount": 1
+            },
+            {
+                "name": "Sunset Herb",
+                "amount": 3
+            }
+        ]
+    },
+    {
+        "name": "Tireless Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Fatigue",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "ThckFireDrgnScl",
+                "amount": 2
+            },
+            {
+                "name": "Energy Drink",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Anchor Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Quake Res",
+                "points": 1
+            },
+            {
+                "name": "Sleep",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Blangonga Pelt",
+                "amount": 1
+            },
+            {
+                "name": "Power Pill",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Tectonic Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Quake Res",
+                "points": 3
+            },
+            {
+                "name": "Sleep",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Gaoren Pincer",
+                "amount": 1
+            },
+            {
+                "name": "Blangonga Tail",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Tectonic Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Quake Res",
+                "points": 3
+            },
+            {
+                "name": "Sleep",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Hard Gaoren Claw",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Snowblower Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Snow Res",
+                "points": 1
+            },
+            {
+                "name": "Terrain",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Giaprey Scale",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Snowplow Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Snow Res",
+                "points": 3
+            },
+            {
+                "name": "Terrain",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Blangonga Fang",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "SnowblowerJewel+",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Snow Res",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "LeathrBlangoTail",
+                "amount": 1
+            },
+            {
+                "name": "Giaprey Scale+",
+                "amount": 3
+            }
+        ]
+    },
+    {
+        "name": "Tip Toe Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Sneak",
+                "points": 1
+            },
+            {
+                "name": "Map",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Sharp Claw",
+                "amount": 1
+            },
+            {
+                "name": "Ivy",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Ninja Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Sneak",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Chameleos Hide",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Strength Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Health",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Bulldrome Hide",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Artisan Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Artisan",
+                "points": 1
+            },
+            {
+                "name": "Potential",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Monoblos Heart",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Artisan Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Artisan",
+                "points": 1
+            },
+            {
+                "name": "Potential",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Ceanataur Claw+",
+                "amount": 1
+            },
+            {
+                "name": "Lao-ShanCarapace",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Master Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Artisan",
+                "points": 4
+            },
+            {
+                "name": "Potential",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Akantor Claw",
+                "amount": 1
+            },
+            {
+                "name": "Daora Sharp Claw",
+                "amount": 2
+            },
+            {
+                "name": "Basarios Wing",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Fencer Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Fencing",
+                "points": 1
+            },
+            {
+                "name": "Recovery",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Rathalos Plate",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Fencer Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Fencing",
+                "points": 1
+            },
+            {
+                "name": "Recovery",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Azure LaoS Shell",
+                "amount": 2
+            },
+            {
+                "name": "Slvr Rthlos Tail",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Swordsman Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Fencing",
+                "points": 4
+            },
+            {
+                "name": "Recovery",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Slvr Rthlos Wing",
+                "amount": 1
+            },
+            {
+                "name": "Fatalis Eye",
+                "amount": 1
+            },
+            {
+                "name": "Majestic Horn",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Razor Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Sharpness",
+                "points": 1
+            },
+            {
+                "name": "Defense",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Ceanataur Pincer",
+                "amount": 1
+            },
+            {
+                "name": "Sharpened Beak",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Cutter Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Sharpness",
+                "points": 4
+            },
+            {
+                "name": "Defense",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Gravios BrainStm",
+                "amount": 1
+            },
+            {
+                "name": "Black Blos Tail",
+                "amount": 2
+            },
+            {
+                "name": "Garuga Wing",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Sword Draw Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Sword Draw",
+                "points": 1
+            },
+            {
+                "name": "Expert",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "MonoblosCarapace",
+                "amount": 2
+            },
+            {
+                "name": "Rathalos Wing",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Sword Draw Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Sword Draw",
+                "points": 1
+            },
+            {
+                "name": "Expert",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "StrRathalosWing",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "UnsheathingJewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Sword Draw",
+                "points": 3
+            },
+            {
+                "name": "Expert",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "HrdCeanataurClaw",
+                "amount": 3
+            },
+            {
+                "name": "Rathalos Ruby",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "ShortChargeJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ShortCharg",
+                "points": 1
+            },
+            {
+                "name": "Constitutn",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Daora Horn",
+                "amount": 1
+            },
+            {
+                "name": "ElderDragonBlood",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "ShortChargeJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ShortCharg",
+                "points": 1
+            },
+            {
+                "name": "Constitutn",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Rajang Horn",
+                "amount": 1
+            },
+            {
+                "name": "DaoraDragonScal+",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "RapidChargeJewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "ShortCharg",
+                "points": 4
+            },
+            {
+                "name": "Constitutn",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "GoldRajangPelt+",
+                "amount": 2
+            },
+            {
+                "name": "ThckDaoraDrgnScl",
+                "amount": 3
+            },
+            {
+                "name": "HvyLavasiothFang",
+                "amount": 4
+            }
+        ]
+    },
+    {
+        "name": "Expert Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Expert",
+                "points": 1
+            },
+            {
+                "name": "Health",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Blue Kut-Ku Shl",
+                "amount": 1
+            },
+            {
+                "name": "Anteka Antlers",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Celebrity Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Expert",
+                "points": 3
+            },
+            {
+                "name": "Health",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Teostra Shell",
+                "amount": 1
+            },
+            {
+                "name": "Twisted Horn",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Celebrity Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Expert",
+                "points": 3
+            },
+            {
+                "name": "Health",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Teostra Horn+",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Hermit Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Expert",
+                "points": 5
+            },
+            {
+                "name": "Health",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Fire Dragon Pwdr",
+                "amount": 2
+            },
+            {
+                "name": "Splendid Beak",
+                "amount": 1
+            },
+            {
+                "name": "Giadrome Skull",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Grinder Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "SwdShrpner",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Earth Crystal",
+                "amount": 1
+            },
+            {
+                "name": "Giadrome Claw",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Stone Wall Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Guard",
+                "points": 1
+            },
+            {
+                "name": "Stamina",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Basarios Shell",
+                "amount": 1
+            },
+            {
+                "name": "Hermitaur Shell",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "IronCurtainJewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Guard",
+                "points": 3
+            },
+            {
+                "name": "Stamina",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Gaoren Spine",
+                "amount": 1
+            },
+            {
+                "name": "Gravios Skl Shl",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "IronCurtainJewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Guard",
+                "points": 3
+            },
+            {
+                "name": "Stamina",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Gravios Carapace",
+                "amount": 1
+            },
+            {
+                "name": "Gaoren Claw",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Hard Wall Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Guard Up",
+                "points": 1
+            },
+            {
+                "name": "Stamina",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Blk Gravios Shl",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "StrongWall Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Guard Up",
+                "points": 4
+            },
+            {
+                "name": "Stamina",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Blk Gravios Cpc",
+                "amount": 1
+            },
+            {
+                "name": "Hermitaur Claw+",
+                "amount": 4
+            },
+            {
+                "name": "Lunastra Shell",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Wall Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Guard Up",
+                "points": 3
+            },
+            {
+                "name": "Stamina",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "PlumD.HermitrClw",
+                "amount": 2
+            },
+            {
+                "name": "HvyGraviosShell",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "HvnlyShieldJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Auto-Guard",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Bullfango Pelt",
+                "amount": 1
+            },
+            {
+                "name": "Sm Hermitaur Shl",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Hardball Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Throw",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Blango Pelt",
+                "amount": 2
+            },
+            {
+                "name": "Conga Pelt",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Early Bird Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Reload",
+                "points": 1
+            },
+            {
+                "name": "Hunger",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Sm Ceanataur Shl",
+                "amount": 1
+            },
+            {
+                "name": "Kelbi Hide",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "High Speed Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Reload",
+                "points": 3
+            },
+            {
+                "name": "Hunger",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Kirin Hide",
+                "amount": 1
+            },
+            {
+                "name": "Lao-Shan's Horn",
+                "amount": 1
+            },
+            {
+                "name": "TwstBlkBlosHrn",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "High Speed Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Reload",
+                "points": 3
+            },
+            {
+                "name": "Hunger",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Azure LaoS Horn",
+                "amount": 1
+            },
+            {
+                "name": "Black Blos Cpc",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Cont. Fire Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "AutoReload",
+                "points": 1
+            },
+            {
+                "name": "Protection",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Rathian Plate",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Cont. Fire Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "AutoReload",
+                "points": 1
+            },
+            {
+                "name": "Protection",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Fatalis Scale",
+                "amount": 1
+            },
+            {
+                "name": "Sinister Cloth",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Barrage Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "AutoReload",
+                "points": 4
+            },
+            {
+                "name": "Protection",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Akantor Spike",
+                "amount": 1
+            },
+            {
+                "name": "FireWyvrn BrnStm",
+                "amount": 1
+            },
+            {
+                "name": "Gendrome Skull",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Recoilless Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Recoil",
+                "points": 1
+            },
+            {
+                "name": "Reload",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Gaoren Shell",
+                "amount": 1
+            },
+            {
+                "name": "Blk Gravios Skl",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Recoilless Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Recoil",
+                "points": 1
+            },
+            {
+                "name": "Reload",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "PlumD.HermitrClw",
+                "amount": 1
+            },
+            {
+                "name": "Gaoren Carapace",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Shockless Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Recoil",
+                "points": 4
+            },
+            {
+                "name": "Reload",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Gaoren Thoracic",
+                "amount": 2
+            },
+            {
+                "name": "Wyvern Stone",
+                "amount": 1
+            },
+            {
+                "name": "Lao-Shan's Claw",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "StrongShot Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "NormalS Up",
+                "points": 1
+            },
+            {
+                "name": "Reload",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Congalala Claw",
+                "amount": 1
+            },
+            {
+                "name": "Rumblefish",
+                "amount": 5
+            }
+        ]
+    },
+    {
+        "name": "StrongShotJewel+",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "NormalS Up",
+                "points": 4
+            },
+            {
+                "name": "Reload",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "HvyC.BlangoFang",
+                "amount": 3
+            },
+            {
+                "name": "Blk Rajang Pelt+",
+                "amount": 4
+            },
+            {
+                "name": "Fire Drgn Jwl",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Pierce Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "PierceS Up",
+                "points": 1
+            },
+            {
+                "name": "Reload",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Ceanataur Claw",
+                "amount": 1
+            },
+            {
+                "name": "Pin Tuna",
+                "amount": 3
+            }
+        ]
+    },
+    {
+        "name": "Pierce Jewel+",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "PierceS Up",
+                "points": 4
+            },
+            {
+                "name": "Reload",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "TerraCeanatrClaw",
+                "amount": 3
+            },
+            {
+                "name": "LthrSlvrRthlsTal",
+                "amount": 2
+            },
+            {
+                "name": "Daora Jewel",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Pellet Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "PelletS Up",
+                "points": 1
+            },
+            {
+                "name": "Reload",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Piscine Fang",
+                "amount": 3
+            },
+            {
+                "name": "Wyvern Fang",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Pellet Jewel+",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "PelletS Up",
+                "points": 4
+            },
+            {
+                "name": "Reload",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "HrdE.CongaClaw",
+                "amount": 3
+            },
+            {
+                "name": "Azure LaoS Claw",
+                "amount": 3
+            },
+            {
+                "name": "Chameleos Jewel",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Shot Bonus Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "NormalSAdd",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Lao-Shan's Scale",
+                "amount": 1
+            },
+            {
+                "name": "Normal S Lv3",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "PierceBonusJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "PierceSAdd",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Garuga Scale",
+                "amount": 1
+            },
+            {
+                "name": "Pierce S Lv3",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "PelletBonusJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "PelletSAdd",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Cephalos Fin",
+                "amount": 1
+            },
+            {
+                "name": "Pellet S Lv3",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Crag Bonus Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Crag S Add",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Basarios Shell",
+                "amount": 1
+            },
+            {
+                "name": "Crag S Lv3",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "ScattrBonusJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ClustS Add",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Gravios Shell",
+                "amount": 1
+            },
+            {
+                "name": "Clust S Lv3",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Power Coat Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "PowerCAdd",
+                "points": 1
+            },
+            {
+                "name": "ShortCharg",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Congalala Pelt+",
+                "amount": 1
+            },
+            {
+                "name": "Dark Piece",
+                "amount": 1
+            },
+            {
+                "name": "Power Coating",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "PowerCAddJewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "PowerCAdd",
+                "points": 3
+            },
+            {
+                "name": "ShortCharg",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "E.CongalalaPelt+",
+                "amount": 3
+            },
+            {
+                "name": "Dark Stone",
+                "amount": 2
+            },
+            {
+                "name": "Power Coating",
+                "amount": 50
+            }
+        ]
+    },
+    {
+        "name": "Combo Coat Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ClsRngCAdd",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "DaoraDragonScale",
+                "amount": 1
+            },
+            {
+                "name": "Garuga Mane",
+                "amount": 1
+            },
+            {
+                "name": "CloseRngCoating",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "PoisonCoatJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "PoisonCAdd",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Rubbery Hide",
+                "amount": 1
+            },
+            {
+                "name": "Poison Sac",
+                "amount": 1
+            },
+            {
+                "name": "Poison Coating",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "ParalysCoatJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ParalyCAdd",
+                "points": 1
+            },
+            {
+                "name": "ShortCharg",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Gendrome Hide",
+                "amount": 1
+            },
+            {
+                "name": "Vespoid Wing",
+                "amount": 1
+            },
+            {
+                "name": "ParalysisCoating",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "ParalysisCAddJwl",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "ParalyCAdd",
+                "points": 3
+            },
+            {
+                "name": "ShortCharg",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Gendrome Tail",
+                "amount": 2
+            },
+            {
+                "name": "Vespoid Abdomen",
+                "amount": 1
+            },
+            {
+                "name": "ParalysisCoating",
+                "amount": 20
+            }
+        ]
+    },
+    {
+        "name": "Sleep Coat Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "SleepCAdd",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Plesioth Fin",
+                "amount": 1
+            },
+            {
+                "name": "Sleep Sac",
+                "amount": 1
+            },
+            {
+                "name": "Sleep Coating",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Ammo Box Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Capacity",
+                "points": 1
+            },
+            {
+                "name": "Reload",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Rathian Spike",
+                "amount": 1
+            },
+            {
+                "name": "Remobra Skull",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Ammo Box Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Capacity",
+                "points": 1
+            },
+            {
+                "name": "Reload",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Akantor Scale",
+                "amount": 1
+            },
+            {
+                "name": "Dragonwood+",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Magazine Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Capacity",
+                "points": 4
+            },
+            {
+                "name": "Reload",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Fatalis Horn",
+                "amount": 1
+            },
+            {
+                "name": "Rathian Spike+",
+                "amount": 1
+            },
+            {
+                "name": "Thunderbug Juice",
+                "amount": 5
+            }
+        ]
+    },
+    {
+        "name": "Sniper Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Precision",
+                "points": 1
+            },
+            {
+                "name": "AutoReload",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Anteka Antlers",
+                "amount": 1
+            },
+            {
+                "name": "Sharp Claw",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "SharpshootrJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Precision",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Kelbi Horn",
+                "amount": 1
+            },
+            {
+                "name": "Killer Beetle",
+                "amount": 1
+            },
+            {
+                "name": "Pin Tuna",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "SpecialAtk Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Spc Attack",
+                "points": 1
+            },
+            {
+                "name": "Rec Speed",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Chameleos Claw",
+                "amount": 1
+            },
+            {
+                "name": "Chaos Mushroom",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "SpecialAtkJewel+",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Spc Attack",
+                "points": 3
+            },
+            {
+                "name": "Rec Speed",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Lg Pelagus Fang",
+                "amount": 3
+            },
+            {
+                "name": "LethrGarugaTail",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Element Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ElementAtk",
+                "points": 1
+            },
+            {
+                "name": "Rec Speed",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Kirin Horn",
+                "amount": 1
+            },
+            {
+                "name": "Firestone",
+                "amount": 1
+            },
+            {
+                "name": "Ice Crystal",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Element Jewel+",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "ElementAtk",
+                "points": 4
+            },
+            {
+                "name": "Rec Speed",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "LthrKirinThndrTl",
+                "amount": 2
+            },
+            {
+                "name": "HvyBlangongaFang",
+                "amount": 4
+            },
+            {
+                "name": "Big Wyvern Stone",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Bombardier Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "BombStrUp",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Flame Sac",
+                "amount": 1
+            },
+            {
+                "name": "FlynMealPassReg",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "TrapMasterJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "SpeedSetup",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "ShakalakaTreasre",
+                "amount": 1
+            },
+            {
+                "name": "Shock Trap",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "PickyEater Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Hunger",
+                "points": 1
+            },
+            {
+                "name": "Cooking",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Cephalos Scale",
+                "amount": 1
+            },
+            {
+                "name": "Well-Done Steak",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Fasting Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Hunger",
+                "points": 3
+            },
+            {
+                "name": "Cooking",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Grn Plesioth Fin",
+                "amount": 1
+            },
+            {
+                "name": "Cephalos Scale",
+                "amount": 1
+            },
+            {
+                "name": "Gourmet Steak",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "No Food Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Hunger",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "ThckGrnPlesioScl",
+                "amount": 1
+            },
+            {
+                "name": "Coral Cphlos Fin",
+                "amount": 1
+            },
+            {
+                "name": "Power Juice",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Fatso Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Gluttony",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Congalala Fang",
+                "amount": 1
+            },
+            {
+                "name": "Glutton Tuna",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "QuickEaterJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Cooking",
+                "points": 1
+            },
+            {
+                "name": "Recovery",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Tigrex Fang",
+                "amount": 1
+            },
+            {
+                "name": "Mosswine Hide",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Fast Food Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Cooking",
+                "points": 2
+            },
+            {
+                "name": "Recovery",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Tigrex Fang+",
+                "amount": 1
+            },
+            {
+                "name": "Conga Pelt+",
+                "amount": 2
+            },
+            {
+                "name": "Iodrome Skull",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Scarfing Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Cooking",
+                "points": 4
+            },
+            {
+                "name": "Recovery",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "YamaTsukamiHide",
+                "amount": 3
+            },
+            {
+                "name": "Vibrant Comb",
+                "amount": 2
+            },
+            {
+                "name": "Tigrex Skull Shl",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "BBQ Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "BBQ",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "FlynMealPassReg",
+                "amount": 1
+            },
+            {
+                "name": "Burnt Meat",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Marathon Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Stamina",
+                "points": 1
+            },
+            {
+                "name": "Hunger",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Firestone",
+                "amount": 1
+            },
+            {
+                "name": "Mega Juice",
+                "amount": 1
+            },
+            {
+                "name": "Gourmet Steak",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Sprinter Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Stamina",
+                "points": 4
+            },
+            {
+                "name": "Hunger",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Firecell Stone",
+                "amount": 3
+            },
+            {
+                "name": "Plesioth Fin+",
+                "amount": 1
+            },
+            {
+                "name": "Gypceros Head",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Sprinter Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Stamina",
+                "points": 4
+            },
+            {
+                "name": "Hunger",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "SpecPlesiothFin+",
+                "amount": 1
+            },
+            {
+                "name": "HardGypcerosHead",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "ConstitutnJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Constitutn",
+                "points": 1
+            },
+            {
+                "name": "Stamina",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "FlynMealPassPlus",
+                "amount": 1
+            },
+            {
+                "name": "Sharpened Beak",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Health Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Constitutn",
+                "points": 3
+            },
+            {
+                "name": "Stamina",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Black Narga Pelt",
+                "amount": 3
+            },
+            {
+                "name": "Hypno Beak",
+                "amount": 1
+            },
+            {
+                "name": "Pawprint Stamp",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Health Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Constitutn",
+                "points": 3
+            },
+            {
+                "name": "Stamina",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "BlackNargaPelt+",
+                "amount": 1
+            },
+            {
+                "name": "Hypno Fang",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Protection Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Protection",
+                "points": 1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Commendation",
+                "amount": 1
+            },
+            {
+                "name": "Black Pearl",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "DivineProtectJwl",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Protection",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "UkanlosUnderscl",
+                "amount": 1
+            },
+            {
+                "name": "Commendation S",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Earplug Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "HearProtct",
+                "points": 1
+            },
+            {
+                "name": "Protection",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Garuga Ear",
+                "amount": 1
+            },
+            {
+                "name": "Hornetaur Head",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Earplug Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "HearProtct",
+                "points": 1
+            },
+            {
+                "name": "Protection",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Long Garuga Ear",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Silencer Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "HearProtct",
+                "points": 4
+            },
+            {
+                "name": "Protection",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Azure Rthlos Cpc",
+                "amount": 1
+            },
+            {
+                "name": "Tigrex Skull Shl",
+                "amount": 1
+            },
+            {
+                "name": "Monster Broth",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Silencer Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "HearProtct",
+                "points": 4
+            },
+            {
+                "name": "Protection",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "HvyAzurRthlsShl",
+                "amount": 1
+            },
+            {
+                "name": "LthrChameleoTail",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "PaperweightJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "WindPress",
+                "points": 1
+            },
+            {
+                "name": "Fate",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Diablos Shell",
+                "amount": 1
+            },
+            {
+                "name": "Iron Ore",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "HeavyMetal Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "WindPress",
+                "points": 3
+            },
+            {
+                "name": "Fate",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Chameleos Hide+",
+                "amount": 1
+            },
+            {
+                "name": "Diablos Carapace",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Solid Rock Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "WindPress",
+                "points": 5
+            },
+            {
+                "name": "Fate",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "SpecChameleHide+",
+                "amount": 2
+            },
+            {
+                "name": "HvyDiablosSpine",
+                "amount": 1
+            },
+            {
+                "name": "Purecrystal",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Melt-Proof Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Terrain",
+                "points": 1
+            },
+            {
+                "name": "Faint",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Basarios Shell",
+                "amount": 1
+            },
+            {
+                "name": "Armor Pill",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Anti-Thaw Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Terrain",
+                "points": 3
+            },
+            {
+                "name": "Faint",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "DaoraDragonScale",
+                "amount": 3
+            },
+            {
+                "name": "Daora Tail",
+                "amount": 1
+            },
+            {
+                "name": "Gourmet Fish+",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Anti-Thaw Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Terrain",
+                "points": 3
+            },
+            {
+                "name": "Faint",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Daora Carapace",
+                "amount": 2
+            },
+            {
+                "name": "Basarios Carpace",
+                "amount": 1
+            },
+            {
+                "name": "Immunizer",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Evade Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Evade",
+                "points": 1
+            },
+            {
+                "name": "Cold Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Sm Lobstershell",
+                "amount": 1
+            },
+            {
+                "name": "Hercudrome",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Evade Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Evade",
+                "points": 1
+            },
+            {
+                "name": "Cold Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Narga Scale+",
+                "amount": 1
+            },
+            {
+                "name": "Great Hornfly",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Dodge Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Evade",
+                "points": 3
+            },
+            {
+                "name": "Cold Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Lg Lobstershell",
+                "amount": 1
+            },
+            {
+                "name": "Gendrome Tail",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Jumping Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Evade Dist",
+                "points": 1
+            },
+            {
+                "name": "Attack",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "NargaCuttingWing",
+                "amount": 1
+            },
+            {
+                "name": "Lunastra Spike",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Jumping Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Evade Dist",
+                "points": 1
+            },
+            {
+                "name": "Attack",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "StrNargaCttngWng",
+                "amount": 1
+            },
+            {
+                "name": "Emperor Cricket",
+                "amount": 5
+            }
+        ]
+    },
+    {
+        "name": "Flying Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Evade Dist",
+                "points": 4
+            },
+            {
+                "name": "Attack",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Str Fatalis Wng",
+                "amount": 2
+            },
+            {
+                "name": "Narga Brain Stem",
+                "amount": 1
+            },
+            {
+                "name": "SilverGarugaPelt",
+                "amount": 3
+            }
+        ]
+    },
+    {
+        "name": "Danger Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Potential",
+                "points": 1
+            },
+            {
+                "name": "Protection",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Monoblos Spine",
+                "amount": 1
+            },
+            {
+                "name": "Wyvern Skull Shl",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Crisis Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Potential",
+                "points": 4
+            },
+            {
+                "name": "Protection",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Gold Rajang Pelt",
+                "amount": 1
+            },
+            {
+                "name": "Blood Red Horn",
+                "amount": 1
+            },
+            {
+                "name": "Wht Monoblos Hrn",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Pinch Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Potential",
+                "points": 3
+            },
+            {
+                "name": "Protection",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Akantor Shell",
+                "amount": 1
+            },
+            {
+                "name": "Top-GrdRedHorn",
+                "amount": 1
+            },
+            {
+                "name": "Blk Rajang Pelt",
+                "amount": 3
+            }
+        ]
+    },
+    {
+        "name": "Guts Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Guts",
+                "points": 1
+            },
+            {
+                "name": "MixSucRate",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "PlumD.HermitrShl",
+                "amount": 1
+            },
+            {
+                "name": "RobustWyvernBone",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "More Guts Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Guts",
+                "points": 3
+            },
+            {
+                "name": "MixSucRate",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "HvyLavasiothShl",
+                "amount": 3
+            },
+            {
+                "name": "Hvy Gaoren Spine",
+                "amount": 1
+            },
+            {
+                "name": "Tailed Frog",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Alarm Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Anti-Theft",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Felvine",
+                "amount": 2
+            },
+            {
+                "name": "Unknown Skull",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "StayingPwr Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Everlastng",
+                "points": 1
+            },
+            {
+                "name": "Poison",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Grn Plesioth Scl",
+                "amount": 1
+            },
+            {
+                "name": "Vespoid Shell",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Permanence Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Everlastng",
+                "points": 2
+            },
+            {
+                "name": "Poison",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Grn Plsioth Scl+",
+                "amount": 1
+            },
+            {
+                "name": "Vespoid InnrWng",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Eternal Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Everlastng",
+                "points": 3
+            },
+            {
+                "name": "Poison",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "SpecGrnPlesioFn+",
+                "amount": 1
+            },
+            {
+                "name": "Vspoid Razorwing",
+                "amount": 1
+            },
+            {
+                "name": "Catalyst",
+                "amount": 3
+            }
+        ]
+    },
+    {
+        "name": "Friendship Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Wide Area",
+                "points": 1
+            },
+            {
+                "name": "Sneak",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Alluring Hide",
+                "amount": 1
+            },
+            {
+                "name": "Cactus Flower",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Beloved Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Wide Area",
+                "points": 3
+            },
+            {
+                "name": "Sneak",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Alluring Webbing",
+                "amount": 1
+            },
+            {
+                "name": "Lifepowder",
+                "amount": 1
+            },
+            {
+                "name": "Dosbiscus",
+                "amount": 4
+            }
+        ]
+    },
+    {
+        "name": "Tenderness Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Wide Area",
+                "points": 5
+            },
+            {
+                "name": "Sneak",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "StrAlluringWing",
+                "amount": 3
+            },
+            {
+                "name": "ThckPnkRathnScl",
+                "amount": 4
+            },
+            {
+                "name": "Wyvern Stone",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Backpacker Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Backpackng",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Power Extract",
+                "amount": 1
+            },
+            {
+                "name": "Giant Bone",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Impervious Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "All Resist",
+                "points": 1
+            },
+            {
+                "name": "Everlastng",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Kirin Mane",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Omnipotent Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "All Resist",
+                "points": 3
+            },
+            {
+                "name": "Everlastng",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Kirin Azure Horn",
+                "amount": 1
+            },
+            {
+                "name": "Dragonmoss",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "TrueResistJewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "All Resist",
+                "points": 5
+            },
+            {
+                "name": "Everlastng",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "SpecialKirinHide",
+                "amount": 2
+            },
+            {
+                "name": "AncientDrgnmoss",
+                "amount": 1
+            },
+            {
+                "name": "BlackBeltCoinG",
+                "amount": 3
+            }
+        ]
+    },
+    {
+        "name": "Inferno Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Fire Res",
+                "points": 1
+            },
+            {
+                "name": "Water Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Fire Herb",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Crimson Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Fire Res",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Flame Sac",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Stream Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Water Res",
+                "points": 1
+            },
+            {
+                "name": "ThunderRes",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Knife Mackerel",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Torrent Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Water Res",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Plesioth Scale",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Freeze Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Ice Res",
+                "points": 1
+            },
+            {
+                "name": "Fire Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Ice Crystal",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Glacier Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Ice Res",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Giadrome Hide",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Lightning Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ThunderRes",
+                "points": 1
+            },
+            {
+                "name": "Ice Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Thunderbug",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Thunder Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ThunderRes",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Electro Sac",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Slayer Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Dragon Res",
+                "points": 1
+            },
+            {
+                "name": "Poison",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Hornetaur Head",
+                "amount": 1
+            },
+            {
+                "name": "Dragon Seed",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Extinction Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Dragon Res",
+                "points": 3
+            },
+            {
+                "name": "Poison",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "HornetaurInnrWng",
+                "amount": 2
+            },
+            {
+                "name": "Dragon S",
+                "amount": 3
+            }
+        ]
+    },
+    {
+        "name": "DragonslyrJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Dragon Res",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Hornet Razorwing",
+                "amount": 3
+            },
+            {
+                "name": "Rajang Tail",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "CoolBreeze Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Heat Res",
+                "points": 1
+            },
+            {
+                "name": "Cold Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Blango Pelt",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Cold Wind Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Heat Res",
+                "points": 3
+            },
+            {
+                "name": "Cold Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Blangonga Whiskr",
+                "amount": 1
+            },
+            {
+                "name": "Ice Crystal",
+                "amount": 4
+            }
+        ]
+    },
+    {
+        "name": "ColdBreezeJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Heat Res",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "HrdBlangongaPlt+",
+                "amount": 2
+            },
+            {
+                "name": "Giaprey Hide+",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "WarmBreeze Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Cold Res",
+                "points": 1
+            },
+            {
+                "name": "Heat Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Cephalos Scale",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Hot Wind Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Cold Res",
+                "points": 3
+            },
+            {
+                "name": "Heat Res",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Cephalos Fin",
+                "amount": 1
+            },
+            {
+                "name": "Nitroshroom",
+                "amount": 4
+            }
+        ]
+    },
+    {
+        "name": "HotBreezeJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Cold Res",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "C.BlangongaPelt+",
+                "amount": 2
+            },
+            {
+                "name": "Genprey Hide+",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Map Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Map",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Dragonite Ore",
+                "amount": 1
+            },
+            {
+                "name": "Rainbow Ore",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Gathering Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Gathering",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Dosbiscus",
+                "amount": 1
+            },
+            {
+                "name": "Bughopper",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Grab'n'DashJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "HiSpdGathr",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Great Hornfly",
+                "amount": 1
+            },
+            {
+                "name": "Power Extract",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Good Luck Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Whim",
+                "points": 1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Exciteshroom",
+                "amount": 2
+            },
+            {
+                "name": "Boomerang",
+                "amount": 1
+            },
+            {
+                "name": "Flute",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Blessing Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Whim",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Pnk Rathian Shl",
+                "amount": 1
+            },
+            {
+                "name": "Mega Pickaxe",
+                "amount": 1
+            },
+            {
+                "name": "Mega Bugnet",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "HideCutter Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Carving",
+                "points": 1
+            },
+            {
+                "name": "Fate",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Daora Claw",
+                "amount": 1
+            },
+            {
+                "name": "ShakalakaTreasre",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "HideCutter Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Carving",
+                "points": 1
+            },
+            {
+                "name": "Fate",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Rubbery Hide+",
+                "amount": 1
+            },
+            {
+                "name": "ShakaInheritance",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Carving Jewel",
+        "slots": 3,
+        "price": 450,
+        "skill-points": [
+            {
+                "name": "Carving",
+                "points": 4
+            },
+            {
+                "name": "Fate",
+                "points": -2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "UkanlosDiggngClw",
+                "amount": 3
+            },
+            {
+                "name": "ShakalakaTreasr+",
+                "amount": 1
+            },
+            {
+                "name": "Big Wyvern Stone",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Tranq Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Tranquilzr",
+                "points": 1
+            },
+            {
+                "name": "Fate",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "OrangeHypnoPelt",
+                "amount": 1
+            },
+            {
+                "name": "Piscine Fang",
+                "amount": 1
+            },
+            {
+                "name": "Net",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Knockout Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Tranquilzr",
+                "points": 3
+            },
+            {
+                "name": "Fate",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "OrangeHypnoPelt+",
+                "amount": 3
+            },
+            {
+                "name": "HvyPiscineFang",
+                "amount": 3
+            },
+            {
+                "name": "Trap Tool",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Fate Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Fate",
+                "points": 1
+            },
+            {
+                "name": "Whim",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Steel Egg",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Destiny Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Fate",
+                "points": 3
+            },
+            {
+                "name": "Whim",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Golden Egg",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Fisher Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Fishing",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Cricket",
+                "amount": 1
+            },
+            {
+                "name": "Yambug",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Psychic Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "PsychicVis",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Kut-Ku Ear",
+                "amount": 1
+            },
+            {
+                "name": "Psychoserum",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Perceive Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Perceive",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "RainbowTailFeath",
+                "amount": 1
+            },
+            {
+                "name": "Binoculars",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Feel Good Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Rec Speed",
+                "points": 1
+            },
+            {
+                "name": "Faint",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Pale Extract",
+                "amount": 1
+            },
+            {
+                "name": "Killer Beetle",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "SpeedyRecvrJewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Rec Speed",
+                "points": 3
+            },
+            {
+                "name": "Faint",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Pale Bone",
+                "amount": 1
+            },
+            {
+                "name": "Lao-Shan's Shell",
+                "amount": 3
+            },
+            {
+                "name": "Lifecrystals",
+                "amount": 10
+            }
+        ]
+    },
+    {
+        "name": "SpeedyRecvrJewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Rec Speed",
+                "points": 3
+            },
+            {
+                "name": "Faint",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Pale Khezu Steak",
+                "amount": 1
+            },
+            {
+                "name": "Lifepowder",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Curing Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Recovery",
+                "points": 1
+            },
+            {
+                "name": "Health",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Flabby Hide",
+                "amount": 1
+            },
+            {
+                "name": "Kelbi Horn",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Cure All Jewel",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Recovery",
+                "points": 2
+            },
+            {
+                "name": "Health",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Khezu Hide - Tan",
+                "amount": 1
+            },
+            {
+                "name": "Ancient Potion",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Cure All Jewel+",
+        "slots": 2,
+        "price": 375,
+        "skill-points": [
+            {
+                "name": "Recovery",
+                "points": 3
+            },
+            {
+                "name": "Health",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "KhezuHide-Cream",
+                "amount": 3
+            },
+            {
+                "name": "LunastraCarapace",
+                "amount": 2
+            },
+            {
+                "name": "Honey",
+                "amount": 10
+            }
+        ]
+    },
+    {
+        "name": "Professor Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "MixSucRate",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Book of Combos 1",
+                "amount": 1
+            },
+            {
+                "name": "Springnight Carp",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Armory Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Shot Mix",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Normal S Lv3",
+                "amount": 3
+            },
+            {
+                "name": "Pellet S Lv3",
+                "amount": 2
+            },
+            {
+                "name": "Clust S Lv3",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "SecretArts Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Alchemy",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Health Flute",
+                "amount": 1
+            },
+            {
+                "name": "Ancient Potion",
+                "amount": 1
+            },
+            {
+                "name": "Antiseptic Stone",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Small Arms Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Gunnery",
+                "points": 1
+            },
+            {
+                "name": "Stamina",
+                "points": -1
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Machalite Ore",
+                "amount": 1
+            },
+            {
+                "name": "Gunpowder",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Howitzer Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Gunnery",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Dragonite Ore",
+                "amount": 2
+            },
+            {
+                "name": "Firestone",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Fife Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "Horn",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Akito Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Congalala Pelt",
+                "amount": 2
+            },
+            {
+                "name": "Flute",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Cat Guide Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ComrdGuide",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "Suiko Jewel",
+                "amount": 1
+            },
+            {
+                "name": "Comrade Ticket",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "Cat Guide Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ComrdGuide",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "BattlefieldJewel",
+                "amount": 1
+            },
+            {
+                "name": "Commendation G",
+                "amount": 1
+            },
+            {
+                "name": "Gastronome Tuna",
+                "amount": 1
+            },
+            {
+                "name": "Felvine",
+                "amount": 10
+            }
+        ]
+    },
+    {
+        "name": "Cat Attack Jewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ComradeAtk",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Piercing Claw",
+                "amount": 1
+            },
+            {
+                "name": "Commendation G",
+                "amount": 1
+            },
+            {
+                "name": "Mega Demondrug",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "CatDefenseJewel",
+        "slots": 1,
+        "price": 200,
+        "skill-points": [
+            {
+                "name": "ComradeDef",
+                "points": 2
+            }
+        ],
+        "materials": [
+            {
+                "name": "LapisLazuliJewel",
+                "amount": 1
+            },
+            {
+                "name": "Hvy Kut-Ku Shell",
+                "amount": 1
+            },
+            {
+                "name": "Commendation G",
+                "amount": 1
+            },
+            {
+                "name": "Mega Armorskin",
+                "amount": 1
+            }
+        ]
+    }
+]

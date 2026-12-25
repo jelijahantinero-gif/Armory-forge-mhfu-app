@@ -1,0 +1,125 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidPieceIds(p) {
+      return p is map
+        && p.keys().hasAll(['head', 'chest', 'arms', 'waist', 'legs'])
+        && p.keys().hasOnly(['head', 'chest', 'arms', 'waist', 'legs'])
+        && p.head is string && p.head.size() >= 1 && p.head.size() <= 128
+        && p.chest is string && p.chest.size() >= 1 && p.chest.size() <= 128
+        && p.arms is string && p.arms.size() >= 1 && p.arms.size() <= 128
+        && p.waist is string && p.waist.size() >= 1 && p.waist.size() <= 128
+        && p.legs is string && p.legs.size() >= 1 && p.legs.size() <= 128;
+    }
+
+    function isValidDiscoveredSet(data, setId) {
+      return data is map
+        && data.keys().hasAll([
+          'id', 'name', 'category', 'archetype', 'hunterClass',
+          'weaponFocus', 'weaponSlots', 'pieceIds', 'targets',
+          'notes', 'tags', 'isCommunityCustom', 'openSkillTags',
+          'placements', 'ownerId', 'authorLabel', 'visibility',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'name', 'category', 'archetype', 'hunterClass',
+          'weaponFocus', 'weaponSlots', 'pieceIds', 'targets',
+          'notes', 'tags', 'isCommunityCustom', 'openSkillTags',
+          'placements', 'ownerId', 'authorLabel', 'visibility',
+          'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.id == setId
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 120
+        && data.category in ['slot-efficient', 'popular']
+        && data.archetype is string && data.archetype.size() >= 1 && data.archetype.size() <= 100
+        && data.hunterClass in ['blademaster', 'gunner']
+        && data.weaponFocus is string && data.weaponFocus.size() <= 120
+        && data.weaponSlots is int && data.weaponSlots >= 0 && data.weaponSlots <= 3
+        && isValidPieceIds(data.pieceIds)
+        && data.targets is list && data.targets.size() <= 12
+        && (data.targets.size() == 0 || (
+          data.targets[0] is map
+          && data.targets[0].keys().hasOnly(['skillId', 'points'])
+          && data.targets[0].skillId is string && data.targets[0].skillId.size() <= 64
+          && data.targets[0].points is number
+        ))
+        && data.notes is string && data.notes.size() <= 600
+        && data.tags is list && data.tags.size() <= 12
+        && (data.tags.size() == 0 || (data.tags[0] is string && data.tags[0].size() <= 60))
+        && data.isCommunityCustom is bool && data.isCommunityCustom == true
+        && data.openSkillTags is list && data.openSkillTags.size() <= 24
+        && (data.openSkillTags.size() == 0 || (
+          data.openSkillTags[0] is map
+          && data.openSkillTags[0].keys().hasOnly(['skillId', 'role'])
+          && data.openSkillTags[0].skillId is string && data.openSkillTags[0].skillId.size() <= 64
+          && data.openSkillTags[0].role in ['open-prio', 'open-support']
+        ))
+        && data.placements is list && data.placements.size() <= 24
+        && (data.placements.size() == 0 || (
+          data.placements[0] is map
+          && data.placements[0].keys().hasOnly(['container', 'decorationId'])
+          && data.placements[0].container in ['head', 'chest', 'arms', 'waist', 'legs', 'weapon']
+          && data.placements[0].decorationId is string && data.placements[0].decorationId.size() <= 96
+        ))
+        && isValidId(data.ownerId)
+        && data.authorLabel is string && data.authorLabel.size() >= 1 && data.authorLabel.size() <= 60
+        && data.visibility == 'public'
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /discoveredSets/{setId} {
+      // Public non-PII catalog: readable across dev preview, shared app URL, and any device
+      allow get: if isValidId(setId) && existing().visibility == 'public';
+      allow list: if existing().visibility == 'public';
+
+      allow create: if isVerified()
+        && isValidId(setId)
+        && isValidDiscoveredSet(incoming(), setId)
+        && incoming().ownerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerified()
+        && isValidId(setId)
+        && isValidDiscoveredSet(incoming(), setId)
+        && existing().ownerId == request.auth.uid
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'category', 'archetype', 'weaponFocus', 'notes', 'tags', 'openSkillTags', 'updatedAt'
+        ]);
+
+      allow delete: if isVerified()
+        && isValidId(setId)
+        && existing().ownerId == request.auth.uid;
+    }
+  }
+}

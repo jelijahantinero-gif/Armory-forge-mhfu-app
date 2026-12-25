@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#020617"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="#0f172a" stroke="#f59e0b" stroke-width="10"/>
+  <!-- Minimalist forge shield / anvil emblem -->
+  <path d="M256 96 L380 148 L362 294 C350 358 308 400 256 420 C204 400 162 358 150 294 L132 148 Z" fill="#1e293b" stroke="#f59e0b" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M188 220 H324 L306 266 H206 Z" fill="#f59e0b"/>
+  <rect x="234" y="266" width="44" height="52" rx="6" fill="#fbbf24"/>
+  <rect x="196" y="314" width="120" height="26" rx="8" fill="#f59e0b"/>
+  <circle cx="256" cy="176" r="20" fill="#10b981"/>
+</svg>
